@@ -1,10 +1,8 @@
 # Aether
 
-Observability and confound control in noisy biological signals: separating latent neural structure from non-stationarity, temporal drift, and behavioral shortcuts in electrophysiology and neuroimaging.
+Machine-learning classifiers routinely achieve high scores on brain recordings by exploiting time drift, eye movement, or response preparation instead of the target neural state.
 
-In partially observed biological systems ($y(t) = h(x(t)) + \varepsilon(t)$), apparent decoding accuracy routinely reflects response preparation, timing drift, or cross-session variation rather than the target state. Aether packages portable covariance-geometry instrumentation and pre-registered falsification controls to test whether a candidate biological readout survives competing physical and behavioral explanations.
-
-This repository brings together portable subject-calibrated covariance tools, controlled signal and confound constructions (including temporal-confound falsification where apparent AUC drops from **0.712 to 0.490** after detrending), saved empirical aggregates, and behavioral calibration utilities.
+This repository packages a portable, subject-calibrated covariance toolkit and pre-registered falsification controls to test whether a candidate biological readout survives competing physical and behavioral explanations — demonstrating how temporal drift alone creates an apparent **0.712 AUC** that collapses to **0.490** after detrending, and benchmarking neural covariance readouts (**0.518–0.552**) directly against cheap eye-tracking baselines (**0.794**).
 
 ## The measurement problem
 
