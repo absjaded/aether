@@ -2,7 +2,7 @@
 
 Machine-learning classifiers routinely achieve high scores on brain recordings by exploiting time drift, eye movement, or response preparation instead of the target neural state.
 
-This repository packages a portable, subject-calibrated covariance toolkit and pre-registered falsification controls to test whether a candidate biological readout survives competing physical and behavioral explanations — demonstrating how temporal drift alone creates an apparent **0.712 AUC** that collapses to **0.490** after detrending, and benchmarking neural covariance readouts (**0.518–0.552**) directly against cheap eye-tracking baselines (**0.794**).
+This repository packages a portable, subject-calibrated covariance toolkit and pre-registered falsification controls to test whether a candidate biological readout survives competing physical and behavioral explanations — showing in a controlled synthetic confound test how temporal drift alone creates an apparent **0.712 AUC** that collapses to **0.490** after detrending, and preserving separate empirical ROAMM probes (eye-tracking **0.794** vs. EEG covariance readouts **0.518–0.552** under distinct protocols).
 
 ## The measurement problem
 
