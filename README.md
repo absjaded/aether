@@ -1,15 +1,10 @@
 # Aether
 
-Measuring the structure of a judgment before it becomes a report.
+Observability and confound control in noisy biological signals: separating latent neural structure from non-stationarity, temporal drift, and behavioral shortcuts in electrophysiology and neuroimaging.
 
-A person's answer is an observable outcome. The neural activity preceding it
-may contain additional structure, mixed with preparation to respond, task
-difficulty and individual variation. Aether investigates whether that structure
-can be isolated and made computationally usable.
+In partially observed biological systems ($y(t) = h(x(t)) + \varepsilon(t)$), apparent decoding accuracy routinely reflects response preparation, timing drift, or cross-session variation rather than the target state. Aether packages portable covariance-geometry instrumentation and pre-registered falsification controls to test whether a candidate biological readout survives competing physical and behavioral explanations.
 
-This repository brings together selected experiments and portable measurement
-tools from that investigation: supervised learning on covariance features,
-signal and confound constructions, saved results, and behavioral collection tools.
+This repository brings together portable subject-calibrated covariance tools, controlled signal and confound constructions (including temporal-confound falsification where apparent AUC drops from **0.712 to 0.490** after detrending), saved empirical aggregates, and behavioral calibration utilities.
 
 ## The measurement problem
 
